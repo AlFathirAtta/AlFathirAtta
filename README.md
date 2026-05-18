@@ -47,16 +47,6 @@ Di bawah ini adalah beberapa teknologi, bahasa pemrograman, dan *tools* yang bia
 
 ---
 
-### 📈 GitHub Stats
-`AlFathirAtta`
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=AlFathirAtta&show_icons=true&theme=radial&hide_border=true" alt="GitHub Stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlFathirAtta&layout=compact&theme=radial&hide_border=true" alt="Top Languages" height="150" />
-</p>
-
----
-
 ### 🤝 Connect with Me
 
 Yuk, terhubung dan berkolaborasi! Kamu bisa menemukan saya di platform berikut:
